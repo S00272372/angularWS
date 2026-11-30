@@ -51,3 +51,9 @@ app-cars {
 h2 {
   margin-bottom: 1rem;
 }
+
+.error-snackbar {
+  --mat-snack-bar-container-color: #b3261e;
+  --mat-snack-bar-supporting-text-color: #ffffff;
+  --mat-snack-bar-button-color: #ffffff;
+}

@@ -2,13 +2,14 @@ import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 import { Observable } from 'rxjs';
 import { Car, CreateCarDto, UpdateCarDto } from '../models/car.model';
+import { environment } from '../../../../environments/environment';
 
 @Injectable({
   providedIn: 'root',
 })
 export class CarService {
   private http = inject(HttpClient);
-  private apiUrl = 'http://localhost:3000/cars';
+    private readonly apiUrl = `${environment.apiUri}/cars`;
 
   getCars(): Observable<Car[]> {
     return this.http.get<Car[]>(this.apiUrl);
